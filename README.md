@@ -9,9 +9,7 @@ IT Student
 * 🌍  I'm based in Krabi , Thailand
 * ✉️  You can contact me at [68219010005@kbtc.ac.th](mailto:68219010005@kbtc.ac.th)
 
-
-
-My Socials
+My Skill
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="45" height="45"/>
@@ -20,6 +18,14 @@ My Socials
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" alt="Arduino" width="45" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-original.svg" alt="Photoshop" width="45" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/illustrator/illustrator-original.svg" alt="Illustrator" width="45" height="45"/>
+</p>
+
+My Socials
+
+<p align="left">
+  <a href="https://github.com/Teakayut" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="45" height="45" />
+  </a>
 </p>
 
 <b>My GitHub Stats</b>
